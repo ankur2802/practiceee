@@ -6,6 +6,8 @@ public class Practiceee {
 		// TODO Auto-generated method stub
 
 		System.out.println("hiiiiiiiiii");
+		System.out.println("hellooooooo");
+		
 	}
 
 }
